@@ -46,13 +46,13 @@ https://docs.bmc.com/docs/innovationsuite/cloud/importing-the-export-packages-to
 
 # Build and installation using the source code:
 Please follow those steps:
-Create your developer environment:
-https://docs.bmc.com/docs/innovationsuite/cloud/setting-up-your-ide-and-installing-innovation-sdk-679716356.html
-You will need nodeJs, maven and Java.
+* Create your developer environment:
+* https://docs.bmc.com/docs/innovationsuite/cloud/setting-up-your-ide-and-installing-innovation-sdk-679716356.html
+* You will need nodeJs, maven and Java.
 
 To deploy:
-https://docs.bmc.com/docs/innovationsuite/cloud/creating-a-project-using-maven-and-the-archetype-679717111.html
-https://docs.bmc.com/docs/innovationsuite/cloud/deploying-your-digital-service-application-for-the-first-time-to-start-working-in-innovation-studio-679716363.html
+* https://docs.bmc.com/docs/innovationsuite/cloud/creating-a-project-using-maven-and-the-archetype-679717111.html
+* https://docs.bmc.com/docs/innovationsuite/cloud/deploying-your-digital-service-application-for-the-first-time-to-start-working-in-innovation-studio-679716363.html
 
 Here are the steps:
 * Clone this repository,
@@ -77,10 +77,10 @@ Please find support on the Developer BMC Community if you have any questions or 
 
 
 # Links:
-BMC Innovation Youtube channel (https://www.youtube.com/bmcdigitalinnovator),
-BMC Developer portal (https://developers.bmc.com/site/global/home/index.gsp),
-BMC Developer Community (https://communities.bmc.com/community/developer/content?filterID=contentstatus%5Bpublished%5D~objecttype~objecttype%5Bthread%5D),
-BMC Documentation for Innovation Suite (https://docs.bmc.com/docs/innovationsuite/cloud/home-679716249.html),
+* BMC Innovation Youtube channel (https://www.youtube.com/bmcdigitalinnovator),
+* BMC Developer portal (https://developers.bmc.com/site/global/home/index.gsp),
+* BMC Developer Community (https://communities.bmc.com/community/developer/content?filterID=contentstatus%5Bpublished%5D~objecttype~objecttype%5Bthread%5D),
+* BMC Documentation for Innovation Suite (https://docs.bmc.com/docs/innovationsuite/cloud/home-679716249.html),
 
 
 # Most important:
