@@ -1,6 +1,8 @@
 # Sample-Library-Public
 History:
-* Version: 0.1, 2017/31/10
+* Version:
+* 0.2, 2017/12/08, Converting the project to 17-11 and adding 
+* 0.1, 2017/10/31, Initial release.
 * Author: Laurent Matheo.
 
 
@@ -20,6 +22,7 @@ Javascript View Components:
 * Star System: Show how to pass and get information from a view component as well as showing how to display complex information in View * Designer (slider to select the number of stars, color picker, showing the stars in the canvas etc...),
 * Show how to use the "Refresh" Action to call a method in a View Component and insert the View Component into a record editor,
 * Calling a Custom Command and Custom Rest API using BMC OOTB resources objects,
+* Calling a Javascript Action from Javascript Code using "rxAction" method.
 
 
 Javascript Actions:
